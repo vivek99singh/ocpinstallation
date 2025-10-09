@@ -1,0 +1,31 @@
+# Azure Credentials (DO NOT COMMIT)
+azure-credentials.json
+azure-env.sh
+azure-env.ps1
+azure-upi-with-credentials.sh
+azure-credentials.env
+
+# Terraform working files (DO NOT COMMIT)
+**/.terraform/
+**/.terraform.lock.hcl
+**/terraform.tfstate
+**/terraform.tfstate.backup
+**/terraform.tfvars
+**/.terraform.tfstate.lock.info
+
+# OpenShift installation files
+**/openshift-install-dir/
+**/openshift-install.exe
+**/oc.exe
+**/kubectl.exe
+**/*.ign
+**/install-config.yaml
+
+# Pull secret (DO NOT COMMIT)
+**/pull-secret.txt
+**/pull-secret
+
+# Temporary files
+**/*.tmp
+**/*.log
+**/*.zip
